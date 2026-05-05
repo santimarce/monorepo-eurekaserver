@@ -1,0 +1,6 @@
+interface:
+  display_name: "Productos API"
+  short_description: "Contrato REST del micro de productos"
+  default_prompt: "Use $productos-service-api para modificar o documentar endpoints REST de productos."
+policy:
+  allow_implicit_invocation: true

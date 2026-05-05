@@ -1,0 +1,6 @@
+interface:
+  display_name: "Productos Testing"
+  short_description: "Tests unitarios, MVC e integracion"
+  default_prompt: "Use $productos-service-testing para crear o ejecutar pruebas del microservicio de productos."
+policy:
+  allow_implicit_invocation: true

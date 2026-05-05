@@ -1,0 +1,6 @@
+interface:
+  display_name: "Productos Ops"
+  short_description: "Build, run y pruebas manuales locales"
+  default_prompt: "Use $productos-service-ops para levantar o diagnosticar productos-service en local."
+policy:
+  allow_implicit_invocation: true
